@@ -1,5 +1,6 @@
 // FluxGarage LED Animator: one-shot example
 // The Raygun fires once every 4 seconds. In your robot, a button or a sensor would trigger it.
+// Design your own animation at https://fluxgarage.com/led-animator/
 
 #include <Adafruit_NeoPixel.h>
 #include <FluxGarage_LEDAnimator.h>
