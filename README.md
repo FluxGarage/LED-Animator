@@ -1,7 +1,7 @@
 # FluxGarage LED Animator
 
-Non-blocking animations for WS2812 LED modules: rings, jewels, sticks and matrices.
-Design your animation in the browser with the [LED Animator](https://fluxgarage.com/led-animator/), copy the sketch, done.
+Non-blocking animations for any combination of WS2812 LED modules: rings, jewels, sticks and matrices.
+Design your animation in the browser with a live preview in the [LED Animator](https://fluxgarage.com/led-animator/), copy the sketch, done.
 
 ## Quick start
 
