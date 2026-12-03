@@ -1,5 +1,6 @@
 // FluxGarage LED Animator: the same as the basic example, but with FastLED instead of Adafruit NeoPixel.
 // Only the first include changes. You only need the LED library you include here.
+// Design your own animation at https://fluxgarage.com/led-animator/
 
 #include <FastLED.h>
 #include <FluxGarage_LEDAnimator.h>
